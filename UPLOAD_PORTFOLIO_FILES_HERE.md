@@ -1,1 +1,0 @@
-Temporary placeholder to open this pull request. Upload the contents of Personal-Portfolio.zip to the repository root on this branch, preserving the folder structure, then delete this placeholder before merging.
