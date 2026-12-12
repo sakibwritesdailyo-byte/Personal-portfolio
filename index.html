@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#202326" />
+    <meta name="description" content="Sakib — writer, philosopher, synthesizer, and practitioner exploring ideas, disciplines, and reality." />
+    <title>SAKIB — Between Thought and Reality</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header header-on-home" id="site-header" inert>
+        <a class="wordmark" href="/" aria-label="SAKIB — home">
+        <span class="wordmark-symbol" aria-hidden="true">SK</span>
+        <span class="wordmark-rule" aria-hidden="true"></span>
+        <span class="wordmark-name">SAKIB<br />Personal Archive</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="/" data-page="home">HOME</a>
+        <a href="/about" data-page="about">ABOUT</a>
+        <a href="/sections" data-page="sections">SECTIONS</a>
+        <a href="/contact" data-page="contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <main class="view-stage" id="main" tabindex="-1" inert>
+      <section class="view-panel view-home is-active" id="home" data-page-view="home" aria-labelledby="hero-title" tabindex="-1">
+        <figure class="poster-art">
+          <div class="home-hero-intro">
+            <p class="eyebrow">SAKIB · PERSONAL ARCHIVE</p>
+            <h1 id="hero-title">Between Thought <em>and Reality.</em></h1>
+            <p class="home-hero-copy">A personal archive across philosophy, poems, documentary, synthesis, technology, and practice.</p>
+            <div class="home-hero-actions">
+              <a class="home-hero-primary" href="/sections">Explore the archive <span aria-hidden="true">↗</span></a>
+              <a class="home-hero-secondary" href="/about">About Sakib</a>
+            </div>
+            <span class="home-hero-index" aria-hidden="true">01 <i></i> 06</span>
+          </div>
+          <div class="poster-canvas">
+            <img
+              src="/assets/sakib-portfolio-poster.png"
+              alt="Portrait of Sakib in falling snow within a complete monochrome personal-portfolio poster."
+              width="1122"
+              height="1402"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="sr-only">
+            <p>Exploring ideas. Connecting disciplines. Giving thought a shape.</p>
+            <p>Writer, Philosopher, Synthesizer, Practitioner.</p>
+            <p>A personal archive of ideas, creations, and unexplored territories.</p>
+          </figcaption>
+        </figure>
+        <div class="home-actions" aria-label="Explore the portfolio">
+          <div class="home-actions-intro">
+            <p class="eyebrow">THE PERSONAL ARCHIVE</p>
+            <h2>Explore the six territories.</h2>
+            <a class="home-archive-link" href="/sections">Browse all sections <span aria-hidden="true">↗</span></a>
+          </div>
+          <nav class="home-territory-nav" aria-label="Six portfolio territories">
+            <ol id="home-section-links"></ol>
+          </nav>
+        </div>
+      </section>
+
+      <section class="view-panel view-about" id="about" data-page-view="about" aria-labelledby="about-title" aria-hidden="true" inert tabindex="-1">
+        <div class="page-frame">
+          <div class="section-kicker"><span>01 — A NOTE ON THE WORK</span><span class="kicker-line"></span><span>ABOUT</span></div>
+          <div class="about-layout">
+            <div class="about-heading"><p class="eyebrow">BETWEEN THOUGHT AND PRACTICE</p><h1 id="about-title">A life between<br /><em>questions</em> and form.</h1><span class="large-index" aria-hidden="true">01</span></div>
+            <div class="about-text">
+              <p>I am a writer, philosopher, and interdisciplinary practitioner exploring the relationships between ideas, disciplines, and reality.</p>
+              <p>My work moves across poetry, documentary storytelling, philosophical inquiry, religious thought, artificial intelligence, and technology.</p>
+              <p>I am interested not only in understanding ideas, but in connecting them, questioning them, and giving them practical form.</p>
+              <p>I write, explore, synthesize, and build—moving between thought and practice in search of new ways to understand the world.</p>
+              <div class="languages"><span>LANGUAGES</span><p>Bangla <i>·</i> English <i>·</i> Hindi</p></div>
+            </div>
+          </div>
+          <p class="view-note">A personal archive in progress <span>—</span> SAKIB</p>
+        </div>
+      </section>
+
+      <section class="view-panel view-sections" id="sections" data-page-view="sections" aria-labelledby="territories-title" aria-hidden="true" inert tabindex="-1">
+        <div class="page-frame sections-frame">
+          <div class="section-kicker"><span>02 — THE PERSONAL ARCHIVE</span><span class="kicker-line"></span><span>06 TERRITORIES</span></div>
+          <div class="territories-intro"><div><p class="eyebrow">IDEAS TAKE DIFFERENT FORMS</p><h1 id="territories-title">Six ways of <em>looking closer.</em></h1></div><p>Choose a territory to enter its workspace. The archive is ready for your work.</p></div>
+          <div class="territory-grid" id="territory-grid"></div>
+        </div>
+      </section>
+
+      <section class="view-panel view-contact" id="contact" data-page-view="contact" aria-labelledby="contact-title" aria-hidden="true" inert tabindex="-1">
+        <div class="page-frame contact-frame">
+          <div class="section-kicker"><span>03 — AN OPEN INVITATION</span><span class="kicker-line"></span><span>CONTACT</span></div>
+          <div class="contact-layout">
+            <div class="contact-heading"><p class="eyebrow">A CONVERSATION CAN BEGIN ANYWHERE</p><h1 id="contact-title">Something here<br /><em>resonates?</em></h1><span class="large-index" aria-hidden="true">03</span></div>
+            <div class="contact-copy"><p class="contact-eyebrow">Ideas are meant to travel.</p><p>If something here resonates with you, or if you would like to collaborate, exchange ideas, or discuss a project, feel free to reach out.</p><p>Let's create something meaningful.</p><div class="contact-links" id="contact-links"></div></div>
+          </div>
+          <footer class="site-footer"><a class="footer-mark" href="/" aria-label="Return to Home">SAKIB <span>·</span> PERSONAL ARCHIVE</a><span>THOUGHT, IN MOTION</span><a class="back-top" href="/">RETURN HOME ↑</a></footer>
+        </div>
+      </section>
+    </main>
+
+    <div class="intro" id="intro" aria-label="Opening sequence">
+      <video class="intro-video" id="intro-video" autoplay muted playsinline preload="auto" aria-hidden="true"><source src="/assets/opening.mp4" type="video/mp4" /></video>
+      <div class="intro-veil" aria-hidden="true"></div><div class="intro-grain" aria-hidden="true"></div>
+      <div class="intro-mark" aria-hidden="true">SAKIB <i></i> PERSONAL ARCHIVE</div>
+      <div class="intro-text" aria-live="polite" aria-atomic="true"><p class="intro-prelude" id="intro-prelude"></p><p class="intro-word" id="intro-word"></p><p class="intro-follow" id="intro-follow"></p></div>
+      <div class="intro-progress" aria-hidden="true"><span id="intro-progress-fill"></span></div>
+      <button class="skip-intro" id="skip-intro" type="button">SKIP INTRO <span aria-hidden="true">↗</span></button>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
